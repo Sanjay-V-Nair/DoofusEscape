@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee52fb499ddfb1f46b9fcf03010bc6ed, type: 3}
+  m_Name: CharacterAnimatorSO
+  m_EditorClassIdentifier: 
+  animatorKeyVals:
+  - key: walk
+    val: Run
+  - key: idle
+    val: Idle
+  - key: run
+    val: Run
